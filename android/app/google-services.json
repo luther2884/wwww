@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1056379702755",
+    "project_id": "my-ecommerce-app-123-ravelo",
+    "storage_bucket": "my-ecommerce-app-123-ravelo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1056379702755:android:43c412962311af54f8e4d6",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHovlf2lJPCmF84LCj-IvkKH48KEzMnO4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
